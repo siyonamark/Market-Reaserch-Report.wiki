@@ -1,4 +1,4 @@
-The Global [https://marketresearchengine.com/wilsons-disease-treatment-market](https://marketresearchengine.com/wilsons-disease-treatment-market) is expected to exceed more than US$ 650 Million by 2027 at a CAGR of 6% in the given forecast period.  
+The Global [Wilson’s Disease Treatment Market](https://marketresearchengine.com/wilsons-disease-treatment-market) is expected to exceed more than US$ 650 Million by 2027 at a CAGR of 6% in the given forecast period.  
 
 Wilson's disease is also known as progressive lenticular degeneration and hepatolenticular degeneration that causes copper harming in the body. Copper is a vital component for cell functioning; however, unnecessary copper is very lethal and can make lasting harm cell elements of body. Wilson's disease is caused due to excess deposits of copper in the body. By and large, copper is discharged into bile from the eating regimen is wiped out by the liver, streaming out of the body from the gastrointestinal tract. Wilson's disease causes because of excess deposit of copper in the liver, brain and different tissues of the body.
 
